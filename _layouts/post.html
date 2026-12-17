@@ -6,6 +6,7 @@ layout: default
     <h1 class="headline">{{ page.title | escape }}</h1>
     {% if page.standfirst %}<p class="standfirst">{{ page.standfirst | escape }}</p>{% endif %}
     <div class="meta">By {{ page.author | default: 'Staff' | escape }} <span aria-hidden="true">·</span> <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></div>
+    {% if page.author_email %}<div class="meta"><a href="mailto:{{ page.author_email | escape }}">{{ page.author_email | escape }}</a></div>{% endif %}
   </header>
   {% if page.cover %}
     <figure class="article-cover">
